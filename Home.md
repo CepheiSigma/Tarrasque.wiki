@@ -1,1 +1,1 @@
-Welcome to the Tarrasque wiki!
+[安装与使用说明](https://github.com/CepheiSigma/Tarrasque/wiki/Tarrasque%E7%9A%84%E5%AE%89%E8%A3%85%E4%B8%8E%E9%85%8D%E7%BD%AE)
